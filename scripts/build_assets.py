@@ -383,7 +383,7 @@ def projects():
             y += 62
         s.line(56, y, 1144, y, LINE)
         y += 34
-    s.text(56, y + 6, "More projects and live demos at anishseth.xyz", 13, 400, LO, mono=True)
+    s.text(56, y + 6, "More projects and live demos at anishseth.in", 13, 400, LO, mono=True)
     return s
 
 
@@ -432,9 +432,9 @@ def connect():
     s = Svg(1200, 390, "Connect with Anish Seth", "Contact channels: portfolio, LinkedIn, email, X and Instagram.")
     s.frame("connect", 8, TOTAL, "Let's build something intelligent.",
             "AI systems, LLM applications, engineering and products.")
-    chans = [("Portfolio", "anishseth.xyz", "globe"), ("LinkedIn", "in/anish-seth-202200290", "in"),
-             ("Email", "anishseth0510@gmail.com", "mail"), ("X", "@AnishSeth170734", "x"),
-             ("Instagram", "@anish_seth.ai", "ig")]
+    chans = [("Portfolio", "anishseth.in", "globe"), ("LinkedIn", "in/anishseth", "in"),
+             ("Email", "anishseth0510@gmail.com", "mail"), ("X", "@AnishSethx", "x"),
+             ("Instagram", "@anishseth.in", "ig")]
     for i, (n, v, ic) in enumerate(chans):
         x = 56 + i * 220
         s.line(x, 164, x + 208, 164, LINE2)

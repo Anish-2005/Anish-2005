@@ -68,7 +68,7 @@
 
 <sub>
 ◈ More projects, live demos &amp; technical work on
-<a href="https://www.anishseth.xyz"><b>anishseth.xyz</b></a>
+<a href="https://www.anishseth.in"><b>anishseth.in</b></a>
 </sub>
 
 </div>
@@ -122,6 +122,6 @@
 
 **Achievements and certifications:** Finalist at Smart India Hackathon 2024 and 2025 and Hack4Bengal 2025 · Google Student Ambassador · Campus Mantri · Outreach Head · Google AI/ML (AICTE virtual internship) · AWS Academy Cloud Architecting · Oracle Cloud Infrastructure AI Foundations Associate.
 
-**Find Anish Seth online:** [Portfolio — anishseth.xyz](https://www.anishseth.xyz) · [LinkedIn](https://www.linkedin.com/in/anishseth) · [GitHub](https://github.com/Anish-2005) · [X](https://x.com/AnishSeth170734) · [Instagram](https://instagram.com/anish_seth.ai) · [Email](mailto:anishseth0510@gmail.com)
+**Find Anish Seth online:** [Portfolio — anishseth.in](https://www.anishseth.in) · [LinkedIn](https://www.linkedin.com/in/anishseth) · [GitHub](https://github.com/Anish-2005) · [X](https://x.com/AnishSethx) · [Instagram](https://www.instagram.com/anishseth.in/) · [Email](mailto:anishseth0510@gmail.com)
 
 </details>

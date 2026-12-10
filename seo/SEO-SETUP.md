@@ -6,14 +6,14 @@
 
 ## 2. GitHub settings (5 min, biggest on-page win)
 - Name: `Anish Seth`
-- Bio: `Anish Seth · AI/ML engineer & full-stack dev, Kolkata. LLM agents, GraphRAG, document AI. SIH 2024/25 finalist. CSBS '27 · anishseth.xyz`
-- Website: `https://www.anishseth.xyz`
+- Bio: `Anish Seth · AI/ML engineer in Kolkata. I build AI agents on AWS Bedrock with LangGraph and MCP. SIH 2024/25 national finalist · anishseth.in`
+- Website: `https://www.anishseth.in` (the .xyz domain no longer resolves to the site)
 - Pin: Report-Forge, GraphRAG Knowledge Engine, AI Scam Detection Agent, VanMitra, AgriLink, NEXORA
 - Each pinned repo: description starts with keywords, 6–10 topics, homepage URL, 1280×640 social preview, README H1 = `Name — keyword description`
 
 ## 3. Fix inconsistencies (hurts entity matching)
-- LinkedIn: sidebar/SVG use `in/anishseth`; old README used `in/anish-seth-202200290`. Keep ONE.
-- Instagram: `_anish.seth_` (sidebar) vs `anish_seth.ai` (SVG). Keep ONE.
+- LinkedIn: `in/anishseth` everywhere (the old `in/anish-seth-202200290` is retired).
+- Instagram: `@anishseth.in` everywhere, matching anishseth.in.
 - `assets/header.svg` hardcodes followers 23 / stars 30; GitHub shows 25 / 13. Update or remove.
 
 ## 4. Website (`website/head-snippet.html`)
